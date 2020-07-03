@@ -3,7 +3,7 @@ The goal of this research, in short term, is to use direction of arrival data (D
 All analysis and files can be found in this GitHub repository. 
 
 ## Getting Started
-This GitHub repository is organized by three main folders
+This Github repository is organized by three main folders
 - Matrix-Pi
 - Preprocessing
 - Postprocessing
