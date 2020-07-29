@@ -2,6 +2,9 @@
 1. [Installing Matrix Software](#Installing-Matrix-Software)
 2. [Installing ODAS](#Installing-ODAS)
 3. [Installing Recording System for CSE4223](#Installing-Recording-System-for-CSE4223)
+   * [Rclone](#Rclone)
+   * [NTP Service](#NTP-Service)
+   * [System Install](#System-Install)
 
 <sup>All installation instructions are credited to IntRoLab and Matrix Lab. Reference: [Direction of Arrival for MATRIX Voice/Creator Using ODAS](https://www.hackster.io/matrix-labs/direction-of-arrival-for-matrix-voice-creator-using-odas-b7a15b) </sup>
 
@@ -63,10 +66,46 @@ This branch of ODAS recorded data from **all eight microphones** and writes them
 
 ---
 ### Installing Recording System for CSE4223
+#### Rclone
+Install Rclone 
+```
+curl -L https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh | bash
+```
+#### NTP Service
+Install NTPD and Connect to UCSD NTP server
+```
+apt-get install ntp
+systemctl stop systemd-timesyncd
+systemctl disable systemd-timesyncd
+​/etc/init.d/ntp stop
+​/etc/init.d/ntp start
+```
+Edit NTP Configuration File
+```
+nano /etc/ntp.conf
+```
+Add the Following Line to the File
+```
+# pool.ntp.org maps to more than 300 low-stratum NTP servers.
+# Your server will pick a different set every time it starts up.
+# *** Please consider joining the pool! ***
+# *** ***
+server ntp.ucsd.edu
+```
+Restart NTP Service
+```
+/etc/init.d/ntp restart
+```
+<sup>Reference: [NTP Client and Server on RaspBerry Pi](http://raspberrypi.tomasgreno.cz/ntp-client-and-server.html) </sup>
+
+#### System Install
 Clone & Build Recording System Made Specifically for the Lab
 ```
 cd ~/odas
 git clone https://github.com/yihanhu97/CSE4223-ODAS.git
 git checkout system-install
+```
+Run the Python Script to install and Provide a Device Number
+```
 ./build.py
 ```
