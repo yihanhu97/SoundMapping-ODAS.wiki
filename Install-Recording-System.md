@@ -6,7 +6,7 @@
    * [NTP Service](#NTP-Service)
    * [System Install](#System-Install)
 
-<sup>All installation instructions are credited to IntRoLab and Matrix Lab. Reference: [Direction of Arrival for MATRIX Voice/Creator Using ODAS](https://www.hackster.io/matrix-labs/direction-of-arrival-for-matrix-voice-creator-using-odas-b7a15b) </sup>
+<sup>All Matrix and ODAS installation instructions are credited to IntRoLab and Matrix Lab. Reference: [Direction of Arrival for MATRIX Voice/Creator Using ODAS](https://www.hackster.io/matrix-labs/direction-of-arrival-for-matrix-voice-creator-using-odas-b7a15b) </sup>
 
 ---
 All programs are running on `Raspbian GNU/Linux 9 (stretch)`.
