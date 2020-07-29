@@ -4,6 +4,6 @@ All analysis and files can be found in this GitHub repository.
 
 ## Getting Started
 This Github repository is organized by three main folders
-- Matrix-Pi
+- Matrix
 - Preprocessing
 - Postprocessing
