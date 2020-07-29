@@ -105,7 +105,7 @@ cd ~/odas
 git clone https://github.com/yihanhu97/CSE4223-ODAS.git
 git checkout system-install
 ```
-Run the Python Script to install and Provide a Device Number
+Run the Python Script to Install and Provide a Device Number
 ```
 ./build.py
 ```
