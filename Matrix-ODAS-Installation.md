@@ -1,6 +1,7 @@
 ## Table of Contents
 1. [Installing Matrix Software](#Installing-Matrix-Software)
 2. [Installing ODAS](#Installing-ODAS)
+3. [Installing Matrix-CSE4223] (#Installing-Matrix-CSE4223]
 
 <sup>All installation instructions are credited to IntRoLab and Matrix Lab. Reference: [Direction of Arrival for MATRIX Voice/Creator Using ODAS](https://www.hackster.io/matrix-labs/direction-of-arrival-for-matrix-voice-creator-using-odas-b7a15b) </sup>
 
@@ -59,3 +60,5 @@ cmake ..
 make
 ```
 This branch of ODAS recorded data from **all eight microphones** and writes them into raw files that can be decoded into eight channel recordings on Audacity. 
+---
+### Installing Matrix-CSE4223
