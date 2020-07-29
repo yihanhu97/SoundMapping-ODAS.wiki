@@ -1,8 +1,6 @@
 ## Table of Contents
-1. [Installing Matrix Software](#first)
-2. [Installing ODAS](#second)
-3. [Third Example](#third)
-
+1. [Installing Matrix Software](#Installing-Matrix-Software)
+2. [Installing ODAS](#Installing-ODAS)
 
 <sup>All installation instructions are credited to IntRoLab and Matrix Lab. Reference: [Direction of Arrival for MATRIX Voice/Creator Using ODAS](https://www.hackster.io/matrix-labs/direction-of-arrival-for-matrix-voice-creator-using-odas-b7a15b) </sup>
 
@@ -39,7 +37,7 @@ Reboot Once More
 ```
 sudo reboot
 ```
-
+---
 ### Installing ODAS
 Install Required Dependancies (one at a time)
 ```
@@ -52,11 +50,12 @@ sudo apt install libjson-c-dev
 Clone & Build Our ODAS Repository
 ```
 cd ~/
-git clone https://github.com/matrix-io/odas.git
+git clone https://github.com/yihanhu97/odas.git
 cd odas
-git checkout yc/add-matrix-demo
+git checkout CSE4223
 mkdir build
 cd build
 cmake ..
 make
 ```
+This branch of ODAS recorded data from **all eight microphones** and writes them into raw files that can be decoded into eight channel recordings on Audacity. 
