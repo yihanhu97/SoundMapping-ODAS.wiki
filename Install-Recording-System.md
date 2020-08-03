@@ -75,14 +75,14 @@ curl -L https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh | bash
 Install NTPD and Connect to UCSD NTP server
 ```
 sudo apt-get install ntp
-systemctl stop systemd-timesyncd
-systemctl disable systemd-timesyncd
-​/etc/init.d/ntp stop
-​/etc/init.d/ntp start
+sudo systemctl stop systemd-timesyncd
+sudo systemctl disable systemd-timesyncd
+​sudo /etc/init.d/ntp stop
+sudo /etc/init.d/ntp start
 ```
 Edit NTP Configuration File
 ```
-nano /etc/ntp.conf
+sudo nano /etc/ntp.conf
 ```
 Add the Following Line to the File
 ```
