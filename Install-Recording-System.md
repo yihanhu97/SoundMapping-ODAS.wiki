@@ -94,7 +94,7 @@ server ntp.ucsd.edu
 ```
 Restart NTP Service
 ```
-/etc/init.d/ntp restart
+sudo /etc/init.d/ntp restart
 ```
 <sup>Reference: [NTP Client and Server on RaspBerry Pi](http://raspberrypi.tomasgreno.cz/ntp-client-and-server.html) </sup>
 
