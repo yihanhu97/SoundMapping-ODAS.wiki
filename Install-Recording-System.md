@@ -108,5 +108,5 @@ git checkout system-install
 ```
 Run the Python Script to Install and Provide a Device Number
 ```
-./build.py
+python3 build.py
 ```
