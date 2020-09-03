@@ -56,7 +56,7 @@ Clone & Build Our ODAS Repository
 cd ~/
 git clone https://github.com/yihanhu97/odas.git
 cd odas
-git checkout CSE4223
+git checkout record
 mkdir build
 cd build
 cmake ..
