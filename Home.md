@@ -1,4 +1,4 @@
-## Welcome to the CSE4223-ODAS wiki!
+## Welcome to the SoundMapping-ODAS wiki!
 The goal of this research, in short term, is to use direction of arrival data (DOA) and audio recordings to localize sound sources in space. .....
 All analysis and files can be found in this GitHub repository. 
 
