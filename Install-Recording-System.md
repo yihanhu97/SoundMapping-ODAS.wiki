@@ -104,7 +104,7 @@ Clone & Build Recording System Made Specifically for the Lab
 ```
 cd ~/odas
 git clone https://github.com/yihanhu97/SoundMapping-ODAS.git
-cd CSE4223-ODAS
+cd SoundMapping-ODAS
 git checkout system-install
 ```
 Run the Python Script to Install and Provide a Device Number
