@@ -5,6 +5,7 @@
    * [Rclone](#Rclone)
    * [NTP Service](#NTP-Service)
    * [System Install](#System-Install)
+4. [Other Useful Links](#Other-Useful-Links)
 
 <sup>All Matrix and ODAS installation instructions are credited to IntRoLab and Matrix Lab. Reference: [Direction of Arrival for MATRIX Voice/Creator Using ODAS](https://www.hackster.io/matrix-labs/direction-of-arrival-for-matrix-voice-creator-using-odas-b7a15b) </sup>
 
@@ -110,3 +111,8 @@ Run the Python Script to Install and Provide a Device Number
 ```
 python3 build.py
 ```
+
+---
+## Other Useful Links
+### Raspberry Pi Setup
+1. Head to section 7 for enterprise WiFi setup. [Raspberry Pi Setup Tutorial](https://mrswirlyeyes.com/tutorials/raspberry_pi_setup)
